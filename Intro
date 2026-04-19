@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALEX .O.| Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">ALEX .O.</h1>
+      <nav id="navbar">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="container">
+      <h2>Hello, I'm ALEXANDER ANSELEM</h2>
+      <p>
+        BUSINESS ADMINISTRATION Student | GADGETS AND DIGITAL EXPERT |
+        INTERNET SERVICES Enthusiast
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I am a 100-level BUSINESS ADMINISTRATION student at the
+        University of Lagos. I am passionate about innovation, engineering,
+        and technology. My interests include GADGETS AND DIGITAL SERVICES, ONLINE AND INTERNET EXPERT, SOFTWARE AND PHYSICAL design,E.T.C. I aspire to develop
+        digital solutions that transform the construction and environmental
+        sectors.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>GADGETS REPAIR EXPERT</h2>
+
+      <div class="skill">
+        <p>SOFTWARE AND HARDWARE SERVICES</p>
+        <div class="bar"><div class="fill" style="width: 90%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>GRAPHICS DESIGNING</p></p>
+        <div class="bar"><div class="fill" style="width: 85%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>SALES OF GADGETS AND ACCESSORIES</p>
+        <div class="bar"><div class="fill" style="width: 75%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>INTERNET SERVICES (LEARNING)</p>
+        <div class="bar"><div class="fill" style="width: 70%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>AFFILIATE MARKETING</p>
+        <div class="bar"><div class="fill" style="width: 60%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>TYPING</p>
+        <div class="bar"><div class="fill" style="width: 85%"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects (Coming Soon)</h2>
+      <div class="projects-grid">
+
+        <div class="project-card" onclick="openModal('modal1')">
+          <h3>GADGETS AND DIGITAL SERVICES Platform</h3>
+          <p>Click to view more</p>
+        </div>
+
+        <div class="project-card" onclick="openModal('modal2')">
+          <h3>REPAIRS OF ALL KIND OF GADGETS AND ITS ACCESSORIES (BOTH SOFTWARE AND HARDWARE)</h3>
+          <p>Click to view more</p>
+        </div>
+
+        <div class="project-card" onclick="openModal('modal3')">
+          <h3>SOFTWARE AND OFFLINE SERVICES</h3>
+          <p>Click to view more</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h3>GADGETS AND DIGITAL SERVICES Platform</h3>
+        <p>
+          A digital platform focused on GADGETS AND DIGITAL SERVICES,PHONE OFFLINE AND ONLINE EXPERT, SOFTWARE solutions.
+          It will provide tools, tutorials, and industry insights for students
+          and professionals.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2')">&times;</span>
+        <h3>GADGETS AND DIGITAL SERVICES</h3>
+        <p>
+          A technology-driven platform dedicated to engineering innovations,
+          research, and digital transformation in the construction industry.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h3>GADGETS AND DIGITAL SERVICES</h3>
+        <p>
+          Future applications aimed at simplifying building design, planning,
+          and visualization using modern software and smart technologies.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact Me</h2>
+
+      <form action="https://formsubmit.co/anselemlexden@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Portfolio Message">
+        <input type="hidden" name="_captcha" value="false">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <div style="margin-top: 20px;">
+        <p><strong>Email:</strong> anselemlexden@gmail.com</p>
+        <p><strong>Phone:</strong> 09060825593</p>
+        <p><strong>GitHub:</strong>
+          <a href="https://github.com/DESTINY-ANSELEM" target="_blank">
+            github.com/DESTINY-ANSELEM
+          </a>
+        </p>
+        <p><strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/lawal-ibrahim-98a3a039a" target="_blank">
+            linkedin.com/in/LEXDEN-ANSELEM
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> ALEX .O.. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
